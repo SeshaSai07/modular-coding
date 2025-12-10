@@ -1,0 +1,24 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Home</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="nav"></div>
+  <div class="container">
+    <h1>Welcome</h1>
+    <p>This is the home page. Use the navigation to signup, login and see todos.</p>
+  </div>
+  <div id="footer"></div>
+
+  <script type="module">
+    import createNavbar from './js/components/navbar.js';
+    import createFooter from './js/components/footer.js';
+
+    document.getElementById('nav').appendChild(createNavbar());
+    document.getElementById('footer').appendChild(createFooter());
+  </script>
+</body>
+</html>
